@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import Home from './pages/Home';
+import Home from "./pages/home.jsx";
 import About from './pages/About';
 import Education from './pages/Education';
 import Skills from './pages/Skills';
